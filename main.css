@@ -17,7 +17,21 @@ html {
   object-fit: cover;
   z-index: -1;
 }
-
+.father {
+  padding: 50px;
+  text-align: center;
+  display: flex;
+}
+.mom {
+  padding: 50px;
+  display: flex;
+  text-align: center;
+}
+.sister {
+  padding: 50px;
+  display: flex;
+  text-align: center;
+}
 .container {
   width: 1440px;
   margin: 0 auto;
@@ -46,6 +60,7 @@ html {
 .nav__wrapper {
   justify-content: space-between;
   display: flex;
+  gap: 20px;
 }
 .water {
   width: 50px;
@@ -56,7 +71,11 @@ html {
   color: aqua;
   margin-top: -30px;
 }
-
+li {
+  text-decoration: none;
+  list-style-type: none;
+  gap: 21px;
+}
 .button {
   padding: 12px 15px;
   border-radius: 3px;
@@ -64,6 +83,7 @@ html {
   color: white;
   border: none;
   cursor: pointer;
+  border-radius: 20px;
 
   transition: background-color 1s ease;
 }
@@ -72,10 +92,11 @@ html {
 }
 .button {
   padding: 12px 15px;
-  border-radius: 3px;
+  border-radius: 15px;
   background-color: blue;
   color: white;
   border: none;
+  gap: 20px;
 }
 
 .hero {
@@ -127,6 +148,7 @@ html {
   grid-template-columns: repeat(2, 300px);
   gap: 20px;
   justify-content: center;
+  display: flex;
 }
 
 .box {
@@ -143,7 +165,7 @@ html {
   transform-style: preserve-3d;
 }
 
-.card:hover .card-inner {
+.box:hover .card-inner {
   transform: rotateY(180deg);
 }
 
@@ -292,7 +314,6 @@ html {
   transform: translate3d(35%, 0, -120px);
 }
 
-/* RIGHT FAR */
 #s1:checked ~ .cards #slide2,
 #s2:checked ~ .cards #slide3,
 #s3:checked ~ .cards #slide4,
@@ -325,7 +346,7 @@ html {
 }
 
 .list:hover .item:not(:hover) {
-  filter: grayscale(1) blur(10px);
+  filter: grayscale(2) blur(5px);
 }
 
 .item {
@@ -378,6 +399,10 @@ html {
   gap: 20px;
   justify-content: space-between;
 }
+.pro__wrapper {
+  display: flex;
+  gap: 30px;
+}
 
 .cart {
   width: 300px;
@@ -391,51 +416,162 @@ html {
   display: flex;
   margin-right: 100px;
 }
-
-.card img {
-  max-width: 100%;
-  max-height: 100%;
-}
-
-.cards:hover .cart:not(:hover) {
-  filter: grayscale(100%) brightness(0.5);
-}
-.cart:hover {
-  transform: scale(1.08);
-  filter: none;
-  z-index: 2;
-}
-
-.overlay {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.6);
-  color: white;
+.pro {
+  position: relative;
+  overflow: hidden;
   display: flex;
+}
+.pro__title {
+  color: white;
   align-items: center;
-  justify-content: center;
-  opacity: 0;
+  text-align: center;
+  margin-top: -100px;
+  margin-right: -300px;
+}
+.pro img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
   transition: 0.3s;
 }
 
-.cart:hover .overlay {
+.pro img {
+  width: 300px;
+  height: 400px;
+
+  border-radius: 15px;
+}
+
+.prohover img {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+
+.text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 10px;
+  opacity: 0;
+  transition: 0.3s;
+  display: flex;
+  justify-content: center;
+  
+}
+
+.pro:hover .text {
   opacity: 1;
 }
-.cap {
-  border-radius: 15px;
+footer {
+  background-color: rgb(70, 65, 65);
 }
-.iron {
-  border-radius: 15px;
-}
-.hulk {
-  border-radius: 15px;
-}
-.tor {
-  border-radius: 15px;
-}
-.project {
-  text-align: center;
+.foot__title {
+  color: yellow;
   align-items: center;
+  text-align: center;
+  margin-top: -30px;
+}
+.tele {
+  width: 55px;
+}
+.ins {
+  width: 50px;
+}
+.twi {
+  width: 50px;
+}
+.tik {
+  width: 50px;
+}
+.you {
+  width: 50px;
+}
+.icons {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 45px;
+}
+.eagle {
+  width: 50px;
+}
+.icons {
+  width: fit-content;
+  height: fit-content;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  gap: 20px;
+  display: block;
+  margin: 0 auto;
+  display: flex;
+}
+
+.socialContainer {
+  width: 52px;
+  height: 52px;
+  background-color: rgb(65, 29, 131);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition-duration: 0.3s;
+  border-radius: 30px;
+}
+
+.containerOne:hover {
+  background-color: #d62976;
+  transition-duration: 0.3s;
+  transform: scale(1.2);
+}
+.containerTwo:hover {
+  background-color: #00acee;
+  transition-duration: 0.3s;
+  transform: scale(1.2);
+}
+
+.containerThree:hover {
+  background-color: #0072b1;
+  transition-duration: 0.3s;
+  transform: scale(1.2);
+}
+
+.containerFour:hover {
+  background-color: #128c7e;
+  transition-duration: 0.3s;
+  transform: scale(1.2);
+}
+
+.socialContainer:active {
+  transform: scale(0.9);
+  transition-duration: 0.3s;
+}
+
+.socialSvg {
+  width: 17px;
+}
+
+.socialSvg path {
+  fill: rgb(255, 255, 255);
+}
+
+.socialContainer:hover .socialSvg {
+  animation: slide-in-top 0.3s both;
+}
+
+@keyframes slide-in-top {
+  0% {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
